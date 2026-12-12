@@ -1,4 +1,4 @@
-#qastho.py - Gabriel Yoan L. Cortez V1.10
+#qastho.py - Gabriel Yoan L. Cortez V2.00
 import sys
 import os
 import re
